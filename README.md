@@ -65,7 +65,7 @@ BabelOS, günlük işleri az kaynakla, temiz ve tutarlı bir arayüzle yapmak i�
 ## Kurulum
 
 > [!NOTE]
-> İlk kurulum dosyası (ISO) yakında [Releases](../../releases) sayfasında yayımlanacak.
+> **BabelOS 0.1.0** yayında. Kurulum dosyasını (ISO, 1,2 GB) [Releases](../../releases/latest) sayfasından indirebilirsiniz.
 
 1. ISO dosyasını [Releases](../../releases) sayfasından indirin.
 2. İndirmeyi doğrulayın (Windows PowerShell) ve çıkan değeri sürüm sayfasındaki SHA-256 ile karşılaştırın:
@@ -83,7 +83,7 @@ BabelOS, günlük işleri az kaynakla, temiz ve tutarlı bir arayüzle yapmak i�
 
 - Debian ve uygulama güncellemeleri **Mağaza → Güncellemeler** sayfasından tek tıkla kurulur.
 - Güvenlik güncellemeleri arka planda otomatik kurulur.
-- BabelOS'un kendi güncelleme kanalı ilk sürümle birlikte devreye girecektir.
+- BabelOS'un kendi güncelleme kanalı henüz yayında değildir. Yayına alındığında yeni BabelOS sürümleri de Mağaza'dan kurulabilecektir.
 
 ## Yol haritası
 
