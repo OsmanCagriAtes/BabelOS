@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- BabelOS uygulama simgesi: koyu yuvarlak kare + Babil halkaları. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1456"/><stop offset="1" stop-color="#0b2a4a"/></linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ffaea"/><stop offset="1" stop-color="#c9a0ff"/></linearGradient>
+    <radialGradient id="o" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#b8fff3"/></radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="58" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#r)" stroke-linecap="round">
+    <circle cx="128" cy="128" r="40" stroke-width="9"  opacity="1"/>
+    <circle cx="128" cy="128" r="66" stroke-width="8"  opacity="0.75"/>
+    <circle cx="128" cy="128" r="92" stroke-width="7"  opacity="0.5"/>
+  </g>
+  <circle cx="128" cy="128" r="17" fill="url(#o)"/>
+</svg>
