@@ -8,8 +8,6 @@
 
 A Linux distribution built on Debian 13 (trixie) and Xfce. The interface is currently in Turkish.
 
-**English** · [Türkçe](README.tr.md)
-
 ![Version](https://img.shields.io/badge/version-0.1.0-2f66f0?style=flat-square)
 ![Base](https://img.shields.io/badge/base-Debian%2013%20trixie-a81d33?style=flat-square)
 ![Desktop](https://img.shields.io/badge/desktop-Xfce-2284f2?style=flat-square)
