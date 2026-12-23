@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- BabelOS uygulama simgesi: koyu yuvarlak kare + Babil halkaları. -->
+<!-- BabelOS app icon: dark rounded square with the Babel rings. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>BabelOS</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1456"/><stop offset="1" stop-color="#0b2a4a"/></linearGradient>
     <linearGradient id="r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ffaea"/><stop offset="1" stop-color="#c9a0ff"/></linearGradient>
