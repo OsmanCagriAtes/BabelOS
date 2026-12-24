@@ -8,13 +8,13 @@
 
 A Linux distribution built on Debian 13 (trixie) and Xfce. The interface is currently in Turkish.
 
-![Version](https://img.shields.io/badge/version-0.1.0-2f66f0?style=flat-square)
+![Version](https://img.shields.io/badge/version-0.1.1-2f66f0?style=flat-square)
 ![Base](https://img.shields.io/badge/base-Debian%2013%20trixie-a81d33?style=flat-square)
 ![Desktop](https://img.shields.io/badge/desktop-Xfce-2284f2?style=flat-square)
 ![Architecture](https://img.shields.io/badge/arch-x86__64-555555?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-3da639?style=flat-square)
 
-[Features](#features) · [Screenshots](#screenshots) · [Requirements](#system-requirements) · [Installation](#installation) · [Roadmap](#roadmap)
+[What's new in 0.1.1](#whats-new-in-011) · [Features](#features) · [Screenshots](#screenshots) · [Requirements](#system-requirements) · [Installation](#installation) · [Roadmap](#roadmap)
 
 <br>
 
@@ -28,6 +28,89 @@ A Linux distribution built on Debian 13 (trixie) and Xfce. The interface is curr
 
 BabelOS is a desktop operating system for everyday work on modest hardware, with a clean and consistent interface. It is based on the stable release of Debian and adds its own desktop layout, an app store and a graphical installer. You can try it from a USB stick without installing it.
 
+## What's new in 0.1.1
+
+Released 24 December 2026: automatic updates and 19 more apps in the Store.
+
+### Getting the update
+
+**On a system installed from the 0.1.0 image, update once by hand:**
+
+1. Open **BabelOS Mağaza** (the Store) and choose **Güncellemeler** (Updates).
+2. Press **Güncellemeleri denetle** (Check for updates) and enter your password.
+3. Press **Tümünü güncelle** (Update all). This installs BabelOS 0.1.1 together with any pending Debian updates.
+4. Close the Store and open it again to see the new apps. Signing out and in once is recommended.
+
+The same from a terminal:
+
+```sh
+sudo apt update && sudo apt upgrade
+```
+
+A live USB session is not updated: install BabelOS first.
+
+### Automatic updates (new)
+
+From 0.1.1 on, you do not have to do anything.
+
+| How | What happens |
+|---|---|
+| In the background | New BabelOS releases are installed within about a day |
+| Open **Mağaza → Güncellemeler** | The newest BabelOS release is installed at once, without a password |
+| Run `babelos-update` in a terminal | The same, from the command line |
+| Flathub apps | Updated once a day, and by **Tümünü güncelle** |
+
+Other application updates are installed with **Tümünü güncelle**; Debian security updates are installed automatically.
+
+Because no password is asked, anyone sitting at the computer can start a BabelOS update. Installing and removing apps still asks for the password.
+
+### 19 new apps (49 in total)
+
+**Sosyal ve Eğlence** (Social and entertainment) is a new Store category. These apps come from [Flathub](https://flathub.org):
+
+| App | What it is |
+|---|---|
+| Spotify | Music and podcasts |
+| Discord | Voice and text communities |
+| Telegram | Messaging and groups |
+| ZapZap | Unofficial desktop client for WhatsApp |
+| Signal | End-to-end encrypted messaging |
+| Zoom | Video meetings |
+
+From the Debian archive:
+
+| Store category | Apps |
+|---|---|
+| **İnternet** | Dino (XMPP chat), Pidgin (several chat accounts) |
+| **Ofis** | Xournal++ (handwritten notes, writing on PDFs), PDF Arranger (merge, split and reorder pages) |
+| **Grafik** | Drawing (simple painting) |
+| **Ses ve Video** | HandBrake (video converter), Shotcut (video editor) |
+| **Geliştirme** | Thonny (Python editor for beginners), Meld (compare files and folders), DB Browser for SQLite |
+| **Araçlar** | Flameshot (screenshots with annotations), Catfish (file search), Disk Kullanımı (disk usage) |
+
+### Good to know about the Flathub apps
+
+- **Disk space:** they are much larger than Debian packages because they bring their own libraries. In our test Spotify, installed first, took about 1.8 GB, and all six together about 6.8 GB. They do not all fit on an 8 GB disk.
+- The first install takes longer. It needs an internet connection.
+- **Signal** shows a warning at first start: its keys are stored unencrypted on disk. The warning comes from the Flathub package; choose **Evet** (Yes) to continue or **Hayır** (No) to quit.
+- **Discord** opens the web browser to sign in, and **ZapZap** opens its welcome page there.
+- Some Flathub packages are maintained by the community rather than by the company behind the app.
+
+### How it was tested
+
+In VirtualBox virtual machines, not yet on real hardware:
+
+- A 0.1.0 live system upgraded to 0.1.1 using the signed files that were published.
+- All 19 new apps were installed and started. Signing in to the online services was not tried.
+
+### Signature
+
+Updates are signed, and BabelOS accepts only packages signed with this key:
+
+```
+BACF 1CA1 5434 5E9B 3C7F  ADF8 621D 061E 1040 5F2A
+```
+
 ## Features
 
 | Feature | Details |
@@ -35,7 +118,7 @@ BabelOS is a desktop operating system for everyday work on modest hardware, with
 | **Modern desktop** | A pill-shaped top bar, a dock that appears when the pointer reaches the bottom edge, and a control center that opens from the clock |
 | **Two layouts** | *BabelOS Desktop* (with the dock) or *Classic Desktop* with a familiar taskbar; choose in Settings |
 | **Quick access** | Launchpad (`Super`+`A`) and Spotlight search (`Super`+`Space`) |
-| **BabelOS Store** | 30 apps for internet, office, graphics, media, development and tools; install and remove with one click |
+| **BabelOS Store** | 49 apps for internet, social media, office, graphics, media, development and tools; install and remove with one click |
 | **Personalization** | 17 wallpapers in 4 themes, a custom login screen, a boot animation and sound |
 | **Security** | Firewall enabled by default, automatic security updates, screen lock |
 | **Extras** | Screen recording, night light, clipboard history, music mode |
@@ -81,17 +164,16 @@ BabelOS is a desktop operating system for everyday work on modest hardware, with
 
 ## Updates
 
-- Debian and application updates are installed with one click from **Mağaza → Güncellemeler** (Store → Updates).
-- Security updates are installed automatically in the background.
-- BabelOS's own update channel is not live yet. Once it is, new BabelOS releases can be installed from the Store too.
-- **Known issue in 0.1.0:** until then, `sudo apt update` and the Store's **Güncellemeleri denetle** (Check for updates) button report an error. Installing apps from the Store is not affected.
+The update channel is live. New releases install automatically from 0.1.1 on; see [What's new in 0.1.1](#whats-new-in-011) for the one manual step on 0.1.0.
+
+The image on the Releases page is still 0.1.0: after installing it, update once as described above. The error that `sudo apt update` and **Güncellemeleri denetle** showed on 0.1.0 is gone.
 
 ## Roadmap
 
 - [x] Live ISO with BIOS and UEFI boot
 - [x] Graphical setup wizard
 - [x] BabelOS Store and desktop components
-- [ ] BabelOS update channel
+- [x] BabelOS update channel
 - [ ] Testing on real hardware (Wi-Fi, sound, Bluetooth, suspend)
 - [ ] Verifying installation with Secure Boot
 - [ ] Verifying dual-boot installation alongside Windows
