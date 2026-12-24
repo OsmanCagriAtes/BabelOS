@@ -1,0 +1,19 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Thu, 24 Dec 2026 20:14:18 +0000
+Label: BabelOS
+Origin: BabelOS
+Suite: stable
+MD5Sum:
+ 5069e5c7482afaec6018d1e92e441263             1071 main/binary-amd64/Packages
+ c21fd1bad671ce0eb927267a3545a736              707 main/binary-amd64/Packages.gz
+SHA1:
+ 0fed1171731720d0c0491908553931ba2bbdd81a             1071 main/binary-amd64/Packages
+ b99e724577fbc12830b9e7cba668966809435681              707 main/binary-amd64/Packages.gz
+SHA256:
+ ea0d96e945c65ae15708ce7385c3158e701bf4d9ac46d4d6234cd10e29155ae9             1071 main/binary-amd64/Packages
+ 2ba221b6d3732f00ac801c7d8805256be5570eb6be7c955cefa3800a36d59182              707 main/binary-amd64/Packages.gz
+SHA512:
+ 96110d8552e024404d94bfa8a35646c6bea827a3272f96da40e27a704991b62c7b8eeb8a457d487472e21b93c2abd1f41754536e78d122cc9cac19eb8a5e0d5f             1071 main/binary-amd64/Packages
+ e6a3664770b9b08afa91a3c1c8177d4e3f70ea26978f505a4f1bf7ab29e265e226e823350a924d90929ded30253550b6b3c39254beca661b5415ab203c915c70              707 main/binary-amd64/Packages.gz
