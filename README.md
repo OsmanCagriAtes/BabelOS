@@ -1,8 +1,8 @@
-# BabelOS update repository
+# YakamozOS update repository (formerly BabelOS)
 
-This branch is the signed package repository that installed BabelOS systems download their updates from
+This branch is the signed package repository that installed systems download their updates from
 (`https://osmancagriates.github.io/BabelOS/apt/`). Its files are generated; please do not edit them by hand.
-To download BabelOS itself, go to the [Releases](https://github.com/OsmanCagriAtes/BabelOS/releases) page.
+BabelOS is now YakamozOS: to download it, go to [YakamozOS Releases](https://github.com/OsmanCagriAtes/YakamozOS/releases).
 
 ## BabelOS 0.1.1 (24 December 2026)
 
