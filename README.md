@@ -1,10 +1,10 @@
-# YakamozOS update repository (formerly BabelOS)
+# YakamozOS update repository
 
-This branch is the signed package repository that installed systems download their updates from
+This branch is the signed package repository that installed YakamozOS systems download their updates from
 (`https://osmancagriates.github.io/BabelOS/apt/`). Its files are generated; please do not edit them by hand.
-BabelOS is now YakamozOS: to download it, go to [YakamozOS Releases](https://github.com/OsmanCagriAtes/YakamozOS/releases).
+To download YakamozOS, go to [Releases](https://github.com/OsmanCagriAtes/YakamozOS/releases).
 
-## BabelOS 0.1.1 (24 December 2026)
+## YakamozOS 0.1.1 (24 December 2026)
 
 Automatic updates and 19 more apps in the Store.
 
@@ -12,9 +12,9 @@ Automatic updates and 19 more apps in the Store.
 
 **On a system installed from the 0.1.0 image, update once by hand:**
 
-1. Open **BabelOS Mağaza** (the Store) and choose **Güncellemeler** (Updates).
+1. Open **Mağaza** (the Store) and choose **Güncellemeler** (Updates).
 2. Press **Güncellemeleri denetle** (Check for updates) and enter your password.
-3. Press **Tümünü güncelle** (Update all). This installs BabelOS 0.1.1 together with any pending Debian updates.
+3. Press **Tümünü güncelle** (Update all). This installs YakamozOS 0.1.1 together with any pending Debian updates.
 4. Close the Store and open it again to see the new apps. Signing out and in once is recommended.
 
 The same from a terminal:
@@ -23,7 +23,7 @@ The same from a terminal:
 sudo apt update && sudo apt upgrade
 ```
 
-A live USB session is not updated: install BabelOS first.
+A live USB session is not updated: install the system first.
 
 ### Automatic updates (new)
 
@@ -31,14 +31,14 @@ From 0.1.1 on, you do not have to do anything.
 
 | How | What happens |
 |---|---|
-| In the background | New BabelOS releases are installed within about a day |
-| Open **Mağaza → Güncellemeler** | The newest BabelOS release is installed at once, without a password |
+| In the background | New YakamozOS releases are installed within about a day |
+| Open **Mağaza → Güncellemeler** | The newest YakamozOS release is installed at once, without a password |
 | Run `babelos-update` in a terminal | The same, from the command line |
 | Flathub apps | Updated once a day, and by **Tümünü güncelle** |
 
 Other application updates are installed with **Tümünü güncelle**; Debian security updates are installed automatically.
 
-Because no password is asked, anyone sitting at the computer can start a BabelOS update. Installing and removing apps still asks for the password.
+Because no password is asked, anyone sitting at the computer can start a YakamozOS update. Installing and removing apps still asks for the password.
 
 ### 19 new apps (49 in total)
 
@@ -81,7 +81,7 @@ In VirtualBox virtual machines, not yet on real hardware:
 
 ### Signature
 
-Updates are signed, and BabelOS accepts only packages signed with this key:
+Updates are signed, and YakamozOS accepts only packages signed with this key:
 
 ```
 BACF 1CA1 5434 5E9B 3C7F  ADF8 621D 061E 1040 5F2A
