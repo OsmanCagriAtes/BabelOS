@@ -1,9 +1,5 @@
-# BabelOS is now YakamozOS
+# YakamozOS update files
 
-The project has a new name. Downloads, documentation and issues are at **[OsmanCagriAtes/YakamozOS](https://github.com/OsmanCagriAtes/YakamozOS)**.
+Download, documentation and issues: **[YakamozOS](https://github.com/OsmanCagriAtes/YakamozOS)**.
 
-- [Download the latest image](https://github.com/OsmanCagriAtes/YakamozOS/releases/latest)
-- [Release notes](https://github.com/OsmanCagriAtes/YakamozOS/releases)
-
-This repository stays because installed systems download their updates from
-`https://osmancagriates.github.io/BabelOS/apt/` (the `gh-pages` branch). Please do not delete it.
+This repository only serves updates to installed systems (the `gh-pages` branch). Please do not delete or rename it.
